@@ -7,21 +7,30 @@ menu.querySelectorAll('a').forEach(a => a.addEventListener('click', () => menu.c
 document.getElementById('contactForm').addEventListener('submit', async (e) => {
   e.preventDefault();
   const form = e.target;
-  const data = new FormData(form);
+  const btn = form.querySelector('.submit-btn');
+  const ajaxUrl = form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/');
+
+  btn.disabled = true;               // evita doble envío
+  btn.textContent = 'Enviando...';
+
   try {
-    const response = await fetch(form.action, {
+    const response = await fetch(ajaxUrl, {
       method: 'POST',
-      body: data,
+      body: new FormData(form),
       headers: { 'Accept': 'application/json' }
     });
-    if (response.ok) {
+    const result = await response.json().catch(() => ({}));
+    if (response.ok && String(result.success) === 'true') {
       document.getElementById('formNote').classList.add('show');
       form.reset();
     } else {
-      alert('Hubo un problema al enviar el mensaje. Intentá de nuevo o escribí directamente por mail.');
+      throw new Error(result.message || 'Error');
     }
   } catch (error) {
-    alert('Hubo un problema al enviar el mensaje. Intentá de nuevo o escribí directamente por mail.');
+    alert('Hubo un problema al enviar el mensaje. Intentá de nuevo o escribí directamente a lic.elianamalvicino@gmail.com');
+  } finally {
+    btn.disabled = false;
+    btn.textContent = 'Enviar consulta';
   }
 });
 
