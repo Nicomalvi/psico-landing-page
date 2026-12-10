@@ -1,0 +1,50 @@
+/* ============ HERO ============ */
+  .hero{
+    position:relative;
+    padding:100px 32px 120px;
+    max-width:100%; margin:0 auto; /*max width 100 en vez de --max*/
+    display:grid; grid-template-columns:1fr; gap:40px; 
+    align-items:center;
+    justify-items:center;text-align:center;
+    
+    background-image:
+      linear-gradient(rgba(234, 240, 246, 0.6), rgba(234,240,246,1)),/*HARDCODEADO*/
+      url('../img/hero_background.jpg');
+    background-size:cover;
+    background-position: center 95%;
+}
+.hero h1{
+  font-size:clamp(2.4rem, 5vw, 3.6rem);
+  /*max-width:11ch; todo en un renglon*/
+  /*PLACEHOLDER*/
+  margin:auto; 
+}
+.hero h1 em{font-style:italic; color:var(--sage-deep);}
+.hero p.lead{
+  margin-top:22px; font-size:1.08rem; color:var(--ink-soft); max-width:46ch;
+  /*PLACEHOLDER*/
+  margin:22px auto 0;
+}
+.hero-ctas{
+  display:flex; gap:16px; margin-top:34px; flex-wrap:wrap;
+  /*PLACEHOLDER*/
+  justify-content:center;
+}
+.btn-primary{
+  background:var(--sage-deep); color:var(--white); padding:14px 28px;
+  border-radius:var(--radius); text-decoration:none; font-size:0.94rem;
+  transition:transform .2s, background .2s;
+}
+.btn-primary:hover{background:var(--ink); transform:translateY(-1px);}
+.btn-ghost{
+  border:1px solid var(--ink); color:var(--ink); padding:13px 26px;
+  border-radius:var(--radius); text-decoration:none; font-size:0.94rem;
+  transition:background .2s;
+}
+.btn-ghost:hover{background:var(--paper-dark);}
+
+@media (max-width:860px){
+  .hero{grid-template-columns:1fr; padding-top:60px;}
+  .hero{padding:60px 20px 80px;}
+  .hero{background-position: 95% 95%; }
+}

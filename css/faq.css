@@ -1,0 +1,68 @@
+/* inicio codigo FAQ =======================================================
+   apertura/cierre se controla 100% con una clase CSS ".open"
+   que agrega/saca un JavaScript
+*/
+.faq{max-width:760px; margin:0 auto;}
+
+/* Cada pregunta es un <div class="faq-item"> que contiene:
+   - un <button class="faq-question"> (el título clickeable)
+   - un <div class="faq-answer"> (la respuesta, oculta por defecto) 
+*/
+.faq-item{
+  border-bottom:1px solid var(--line);
+}
+
+.faq-question{
+  width:100%;
+  background:none;
+  border:none;
+  padding:20px 0;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  cursor:pointer;
+  font-family:inherit;
+  font-size:1rem;
+  font-weight:500;
+  color:var(--ink);
+  text-align:left;
+  transition:color .2s, padding-left .2s;
+}
+.faq-question:hover{
+  color:var(--sage-deep);
+  padding-left:6px;
+}
+
+/* el ícono +/- es un <span> simple dentro del botón */
+.faq-question .icon{
+  width:20px; height:20px; position:relative; flex-shrink:0; margin-left:20px;
+}
+.faq-question .icon::before,
+.faq-question .icon::after{
+  content:""; position:absolute; background:var(--ink); border-radius:2px;
+  transition:transform .25s, background .2s;
+}
+.faq-question .icon::before{width:100%; height:2px; top:9px; left:0;}
+.faq-question .icon::after{width:2px; height:100%; left:9px; top:0;}
+/* cuando el item tiene la clase .open, el "palito" vertical del + gira
+   y desaparece, quedando solo el "-" */
+.faq-item.open .icon::after{transform:rotate(90deg); opacity:0;}
+.faq-item.open .icon::before{background:var(--sage-deep);}
+
+/* la respuesta: colapsada con max-height:0, se expande con .open a un
+   valor fijo (400px) que alcanza de sobra para estos textos.
+   Esto es lo que hace que la animación sea siempre estable: no depende
+   de calcular la altura real del contenido con JS. */
+.faq-answer{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .35s ease, padding .35s;
+  font-size:0.92rem; color:var(--ink-soft); max-width:60ch; text-align:justify;
+  padding:0;
+}
+.faq-item.open .faq-answer{
+  max-height:400px;
+  padding-top:0;
+  padding-bottom:20px;
+}
+/*Fin codigo FAQ =======================================================*/

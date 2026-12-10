@@ -9,7 +9,7 @@
 
 <meta property="og:title" content="Lic. Eliana Malvicino — Psicología Clínica">
 <meta property="og:description" content="Atención psicológica online y presencial para adolescentes y adultos. Terapia Cognitivo-Conductual.">
-<meta property="og:image" content="https://licelianamalvicino.com/sobre_mi.jpg">
+<meta property="og:image" content="https://www.licelianamalvicino.com/img/sobre_mi.jpg">
 <meta property="og:url" content="https://licelianamalvicino.com">
 <meta property="og:type" content="website">
 
@@ -25,7 +25,7 @@
   "jobTitle": "Psicóloga Clínica",
   "description": "Psicóloga clínica (UBA, MN 87.744). Atención a adolescentes y adultos por videollamada y presencial. Terapia Cognitivo-Conductual.",
   "url": "https://www.licelianamalvicino.com",
-  "image": "https://www.licelianamalvicino.com/sobre_mi.jpg",
+  "image": "https://www.licelianamalvicino.com/img/sobre_mi.jpg",
   "email": "lic.elianamalvicino@gmail.com",
   "alumniOf": {
     "@type": "CollegeOrUniversity",
@@ -43,7 +43,7 @@
   "@context": "https://schema.org",
   "@type": "MedicalBusiness",
   "name": "Lic. Eliana Malvicino - Psicología Clínica",
-  "image": "https://www.licelianamalvicino.com/sobre_mi.jpg",
+  "image": "https://www.licelianamalvicino.com/img/sobre_mi.jpg",
   "url": "https://www.licelianamalvicino.com",
   "email": "lic.elianamalvicino@gmail.com",
   "priceRange": "$$",
@@ -61,7 +61,15 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="styles.css">
+<!-- base.css va primero, después uno por sección (en el orden de la página) -->
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/header.css">
+<link rel="stylesheet" href="css/hero.css">
+<link rel="stylesheet" href="css/sobre.css">
+<link rel="stylesheet" href="css/modalidad.css">
+<link rel="stylesheet" href="css/faq.css">
+<link rel="stylesheet" href="css/contacto.css">
+<link rel="stylesheet" href="css/footer.css">
 </head>
 
 
@@ -74,7 +82,7 @@
      HEADER
      Navegación de escritorio + menú mobile (hamburguesa).
      Sección nueva del menú -> editar DOS lugares: .nav-links y .mobile-menu.
-     Estilos: HEADER en styles.css · JS: menú mobile en script.js.
+     css/header.css · js/menu.js
      ================================================================ -->
 <header>
   <nav class="nav">
@@ -100,7 +108,7 @@
 <!-- ================================================================
      HERO
      Título principal y botones, la imagen de fondo se define en el CSS.
-     Estilos: HERO en styles.css.
+     css/hero.css
      ================================================================ -->
 <section class="hero">
   <div>
@@ -121,7 +129,7 @@
 <!-- ================================================================
      SOBRE MÍ  (#sobre)
      Foto (.portrait, la imagen se define en el CSS) + texto y credenciales.
-     Estilos: SOBRE MI en styles.css.
+     css/sobre.css
      ================================================================ -->
 <section class="sobre" id="sobre">
   <div class="sobre-grid">
@@ -129,7 +137,7 @@
     <div class="sobre-text">
       <span class="eyebrow">Comprender para construir sentido</span>
       <h2>Sobre mí</h2>
-      <p style="margin-top:18px; color:var(--ink-soft); text-align:justify;">Soy Eliana Malvicino, licenciada en Psicología por la Universidad de Buenos Aires (MN 87744). 
+      <p>Soy Eliana Malvicino, licenciada en Psicología por la Universidad de Buenos Aires (MN 87744). 
         <br>
         Trabajo con adolescentes y adultos desde la Terapia Cognitivo-Conductual y Conductual Contextual, integrando herramientas 
         basadas en la evidencia y atendiendo a las necesidades de cada persona.
@@ -150,7 +158,7 @@
 <!-- ================================================================
      MODALIDAD  (#modalidad)
      Tres tarjetas (.card) con ícono SVG, título y texto.
-     Estilos: MODALIDAD en styles.css.
+     css/modalidad.css
      ================================================================ -->
 <section id="modalidad">
   <div class="section-head">
@@ -180,10 +188,10 @@
      PREGUNTAS FRECUENTES  (#faq)
      Cada pregunta es un .faq-item con un botón .faq-question y una .faq-answer.
      Pregunta nueva -> faq item nuevo
-     Estilos: FAQ en styles.css · JS: acordeón en script.js.
+     css/faq.css · js/faq.js
      ================================================================ -->
 <section id="faq">
-  <div class="section-head" style="margin:0 auto 48px;">
+  <div class="section-head">
     <span class="eyebrow">Preguntas frecuentes</span>
     <h2>Dudas frecuentes</h2>
   </div>
@@ -228,20 +236,13 @@
         <br><br> <!-- EN UN FUTURO podria comenzar y terminar cada parrafo con <p> </p>, por ahora innecesario -->
         Los honorarios se informan antes de la primera sesión. El pago puede realizarse en pesos o dólares, según tu ubicación.</div>
     </div>
-    <div class="faq-item">
-      <button class="faq-question">
-        ¿Cómo son los honorarios?
-        <span class="icon"></span>
-      </button>
-      <div class="faq-answer">Los honorarios se informan antes de la primera sesión. El pago puede realizarse en pesos o dólares, según tu ubicación.</div>
-    </div>
   </div>
 </section>
 
 <!-- ================================================================
      CONTACTO  (#contacto)
      Texto + formulario (FormSubmit).
-     Estilos: CONTACTO en styles.css · JS: envío del formulario en script.js.
+     css/contacto.css · js/contacto.js
      ================================================================ -->
 <section class="contacto" id="contacto">
   <div class="form-grid">
@@ -280,7 +281,7 @@
 
 <!-- ================================================================
      FOOTER
-     Redes y CV. Estilos: sección FOOTER de styles.css.
+     Redes y CV. css/footer.css
      ================================================================ -->
 <footer>
   <div class="footer-grid">
@@ -288,7 +289,7 @@
     <ul class="footer-links">
       <li><a href="https://www.instagram.com/lic.elianamalvicino/" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="https://www.linkedin.com/in/eliana-malvicino-9296aa201/" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="docs/Eliana Malvicino.pdf" target="_blank" rel="noopener">CV</a></li>
+      <li><a href="docs/eliana-malvicino-cv.pdf" target="_blank" rel="noopener">CV</a></li>
     </ul>
     <span class="copy">© 2026 Lic. Eliana Malvicino</span>
   </div>
@@ -298,7 +299,9 @@
      SCRIPTS
      Menú mobile, envío del formulario y acordeón de FAQ.
      ================================================================ -->
-<script src="script.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/faq.js"></script>
+<script src="js/contacto.js"></script>
 
 </body>
 </html>

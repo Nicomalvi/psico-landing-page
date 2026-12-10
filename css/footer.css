@@ -1,0 +1,10 @@
+/* ============ FOOTER ============ */
+footer{padding:56px 32px; border-top:1px solid var(--line);}
+.footer-grid{
+  max-width:var(--max); margin:0 auto; display:flex; justify-content:space-between;
+  align-items:center; flex-wrap:wrap; gap:20px;
+}
+.footer-links{display:flex; gap:26px; list-style:none; font-size:0.86rem; color:var(--ink-soft);}
+.footer-links a{text-decoration:none;}
+.footer-links a:hover{color:var(--sage-deep);}
+.copy{font-size:0.8rem; color:var(--ink-soft);}
