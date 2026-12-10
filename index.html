@@ -134,6 +134,9 @@
      SOBRE MÍ  (#sobre)
      Carrusel de fotos + texto y credenciales.
      Foto nueva -> copiar un .carrusel-foto entero (zoom propio de una foto -> en su style)
+
+     cada foto tiene su style porque son cambios pequeños, armar una clase carrusel-foto, editar sobre.css... overkill
+
      css/sobre.css · css/carrusel.css · js/carrusel.js
      ================================================================ -->
 <section class="sobre" id="sobre">
@@ -143,7 +146,7 @@
         <div class="carrusel-foto" role="img" aria-label="Eliana en la Asociación Argentina de Salud Mental"
              style="background-image:url('img/sobre-mi/AASM.jpg'); background-size:145% auto; background-position:center 71%;"></div>
         <div class="carrusel-foto" role="img" aria-label="Eliana en una actividad grupal en un aula"
-             style="background-image:url('img/sobre-mi/aula.jpg');"></div>
+             style="background-image:url('img/sobre-mi/aula.jpg'); background-size:auto 120%; background-position:center 50%;"></div>
       </div>
       <button class="carrusel-btn prev" aria-label="Foto anterior">‹</button>
       <button class="carrusel-btn next" aria-label="Foto siguiente">›</button>
