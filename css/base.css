@@ -53,8 +53,12 @@ a{color:inherit;}
 
 /* ============ SECTION helpers ============ */
 section{padding:96px 32px;}
-/* reduzco en particular el espacio vacio entre modalidad y faq */
+/* reduzco en particular el espacio vacio entre motivos, modalidad y faq */
+#motivos{
+  padding-bottom:64px;
+}
 #modalidad{
+  padding-top:64px;
   padding-bottom:64px;
 }
 #faq{

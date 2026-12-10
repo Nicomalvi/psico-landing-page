@@ -6,7 +6,7 @@ header{
   border-bottom:1px solid var(--line);
 }
 /* evito que tocar los botones scrollee de mas y tape titulos */
-#sobre, #modalidad, #faq, #contacto{
+#sobre, #motivos, #modalidad, #faq, #contacto{
     scroll-margin-top:40px;
 }
 

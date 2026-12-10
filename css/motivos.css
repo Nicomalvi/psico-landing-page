@@ -1,0 +1,22 @@
+/* ============ MOTIVOS DE CONSULTA ============ */
+.motivos{
+  max-width:860px; margin:0 auto;
+  display:grid; grid-template-columns:1fr 1fr; gap:16px;
+}
+.motivo{
+  background:var(--white); border:1px solid var(--line); border-radius:var(--radius);
+  padding:22px 24px;
+  transition:transform .15s, border-color .2s, box-shadow .2s;
+}
+/* hover = cuadrito "presionado": baja un poco + sombra hacia adentro */
+.motivo:hover{
+  transform:translateY(2px);
+  border-color:var(--paper-dark);
+  box-shadow:inset 0 2px 6px rgba(22,48,90,0.08);
+}
+.motivo h3{font-size:1rem; font-weight:600; margin-bottom:6px;}
+.motivo p{font-size:0.88rem; color:var(--ink-soft);}
+
+@media (max-width:860px){
+  .motivos{grid-template-columns:1fr;}
+}

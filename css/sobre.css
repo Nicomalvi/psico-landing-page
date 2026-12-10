@@ -7,16 +7,16 @@
 .portrait{
   aspect-ratio:4.24/5; border-radius:var(--radius);
   /* guarda con el aspect ratio raro*/
-  background-image:url('../img/sobre_mi.jpg');
-  
-  /*size + position = centrar foto en parte superior*/
-  background-size:145% auto;
-  background-position:center 71%;
+}
+/* cada foto del carrusel (ver css/carrusel.css) */
+.portrait .carrusel-foto{
+  /*cover = zoom hasta llenar el cuadro, sin dejar huecos (una foto puede pisarlo en su style)*/
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
 
   /*colores*/
   filter:brightness(1.3);
-  
-  position:relative; overflow:hidden;
 }
 .sobre-text > p{margin-top:18px; color:var(--ink-soft); text-align:justify;}
 .sobre-text blockquote{
