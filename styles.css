@@ -94,7 +94,7 @@ header{
       linear-gradient(rgba(234, 240, 246, 0.6), rgba(234,240,246,1)),/*HARDCODEADO*/
       url('img/hero_background.jpg');
     background-size:cover;
-    background-position:center;
+    background-position: center 95%;
 }
 .eyebrow{
   font-size:0.78rem; color:var(--sage-deep); text-transform:uppercase;
@@ -350,6 +350,7 @@ footer{padding:56px 32px; border-top:1px solid var(--line);}
   .form-grid{grid-template-columns:1fr; gap:36px;}
   section{padding:64px 20px;}
   .hero{padding:60px 20px 80px;}
+  .hero{background-position: 95% 95%; }
 }
 
 .mobile-menu{
