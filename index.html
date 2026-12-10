@@ -67,7 +67,15 @@
 
 
 <body>
+<!-- Las secciones son: -->
+<!-- HEADER · HERO · SOBRE MÍ · MODALIDAD · PREGUNTAS FRECUENTES · CONTACTO · FOOTER -->
 
+<!-- ================================================================
+     HEADER
+     Navegación de escritorio + menú mobile (hamburguesa).
+     Sección nueva del menú -> editar DOS lugares: .nav-links y .mobile-menu.
+     Estilos: HEADER en styles.css · JS: menú mobile en script.js.
+     ================================================================ -->
 <header>
   <nav class="nav">
     <div class="logo"><span>Lic. Eliana Malvicino</span></div>
@@ -89,6 +97,11 @@
   </div>
 </header>
 
+<!-- ================================================================
+     HERO
+     Título principal y botones, la imagen de fondo se define en el CSS.
+     Estilos: HERO en styles.css.
+     ================================================================ -->
 <section class="hero">
   <div>
     <span class="eyebrow">Psicología clínica · Online · Presencial</span>
@@ -105,6 +118,11 @@
   </div>
 </section>
 
+<!-- ================================================================
+     SOBRE MÍ  (#sobre)
+     Foto (.portrait, la imagen se define en el CSS) + texto y credenciales.
+     Estilos: SOBRE MI en styles.css.
+     ================================================================ -->
 <section class="sobre" id="sobre">
   <div class="sobre-grid">
     <div class="portrait" role="img" aria-label="Retrato de Lic. Eliana Malvicino"></div>
@@ -129,6 +147,11 @@
   </div>
 </section>
 
+<!-- ================================================================
+     MODALIDAD  (#modalidad)
+     Tres tarjetas (.card) con ícono SVG, título y texto.
+     Estilos: MODALIDAD en styles.css.
+     ================================================================ -->
 <section id="modalidad">
   <div class="section-head">
     <span class="eyebrow">Modalidad de atención</span>
@@ -153,6 +176,12 @@
   </div>
 </section>
 
+<!-- ================================================================
+     PREGUNTAS FRECUENTES  (#faq)
+     Cada pregunta es un .faq-item con un botón .faq-question y una .faq-answer.
+     Pregunta nueva -> faq item nuevo
+     Estilos: FAQ en styles.css · JS: acordeón en script.js.
+     ================================================================ -->
 <section id="faq">
   <div class="section-head" style="margin:0 auto 48px;">
     <span class="eyebrow">Preguntas frecuentes</span>
@@ -209,6 +238,11 @@
   </div>
 </section>
 
+<!-- ================================================================
+     CONTACTO  (#contacto)
+     Texto + formulario (FormSubmit).
+     Estilos: CONTACTO en styles.css · JS: envío del formulario en script.js.
+     ================================================================ -->
 <section class="contacto" id="contacto">
   <div class="form-grid">
     <div class="contacto-info">
@@ -244,18 +278,26 @@
   </div>
 </section>
 
+<!-- ================================================================
+     FOOTER
+     Redes y CV. Estilos: sección FOOTER de styles.css.
+     ================================================================ -->
 <footer>
   <div class="footer-grid">
-    <div class="logo">Lic. Eliana Malvicino</span></div>
+    <div class="logo">Lic. Eliana Malvicino</div>
     <ul class="footer-links">
       <li><a href="https://www.instagram.com/lic.elianamalvicino/" target="_blank" rel="noopener">Instagram</a></li>
       <li><a href="https://www.linkedin.com/in/eliana-malvicino-9296aa201/" target="_blank" rel="noopener">LinkedIn</a></li>
-      <li><a href="docs/Eliana Malvicino.pdf" target="_blank" rel="noopener">Currículum</a></li>
+      <li><a href="docs/Eliana Malvicino.pdf" target="_blank" rel="noopener">CV</a></li>
     </ul>
     <span class="copy">© 2026 Lic. Eliana Malvicino</span>
   </div>
 </footer>
 
+<!-- ================================================================
+     SCRIPTS
+     Menú mobile, envío del formulario y acordeón de FAQ.
+     ================================================================ -->
 <script src="script.js"></script>
 
 </body>
