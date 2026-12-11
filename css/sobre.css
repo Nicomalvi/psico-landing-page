@@ -7,13 +7,11 @@
 .portrait{
   aspect-ratio:4.24/5; border-radius:var(--radius);
   /* guarda con el aspect ratio raro*/
-}
-/* cada foto del carrusel (ver css/carrusel.css) */
-.portrait .carrusel-foto{
-  /*cover = zoom hasta llenar el cuadro, sin dejar huecos (una foto puede pisarlo en su style)*/
-  background-size:cover;
-  background-position:center;
-  background-repeat:no-repeat;
+  background-image:url('../img/sobre-mi/AASM.jpg');
+
+  /*size + position = centrar foto en parte superior*/
+  background-size:145% auto;
+  background-position:center 71%;
 
   /*colores*/
   filter:brightness(1.3);
