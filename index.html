@@ -63,7 +63,7 @@
 
 <!-- base.css va primero, después uno por sección (en el orden de la página) -->
 <link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/carrusel.css"> <!-- genérico, lo usa el hero -->
+<link rel="stylesheet" href="css/carrusel.css"> <!-- genérico, lo usan el hero y sobre mí -->
 <link rel="stylesheet" href="css/header.css">
 <link rel="stylesheet" href="css/hero.css">
 <link rel="stylesheet" href="css/sobre.css">
@@ -144,12 +144,23 @@
 
 <!-- ================================================================
      SOBRE MÍ  (#sobre)
-     Foto (.portrait, la imagen se define en el CSS) + texto y credenciales.
-     css/sobre.css
+     Carrusel de fotos (sin pase automático) + texto y credenciales.
+     Foto nueva -> copiar un .carrusel-foto entero (zoom propio de una foto -> en su style)
+     css/sobre.css · css/carrusel.css · js/carrusel.js
      ================================================================ -->
 <section class="sobre" id="sobre">
   <div class="sobre-grid">
-    <div class="portrait" role="img" aria-label="Retrato de Lic. Eliana Malvicino"></div>
+    <div class="portrait carrusel" aria-label="Fotos de Lic. Eliana Malvicino">
+      <div class="carrusel-track">
+        <div class="carrusel-foto" role="img" aria-label="Eliana en la Asociación Argentina de Salud Mental"
+             style="background-image:url('img/sobre-mi/AASM.jpg'); background-size:145% auto; background-position:center 71%;"></div>
+        <div class="carrusel-foto" role="img" aria-label="Jornada de atención psicológica gratuita de Psico en Acción"
+             style="background-image:url('img/sobre-mi/psico_en_accion.jpg');"></div>
+      </div>
+      <button class="carrusel-btn prev" aria-label="Foto anterior">‹</button>
+      <button class="carrusel-btn next" aria-label="Foto siguiente">›</button>
+      <div class="carrusel-dots"></div>
+    </div>
     <div class="sobre-text">
       <span class="eyebrow">Comprender para construir sentido</span>
       <h2>Sobre mí</h2>

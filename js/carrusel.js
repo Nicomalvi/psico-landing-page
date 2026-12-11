@@ -1,4 +1,4 @@
-// carruseles: cualquier elemento con class="carrusel" (hoy, el fondo del hero)
+// carruseles: cualquier elemento con class="carrusel" (hoy, el fondo del hero y las fotos de sobre mí)
 // las fotos son los .carrusel-foto del HTML
 // data-auto="6000" -> pasa solo cada 6 segundos (sin data-auto no pasa solo)
 document.querySelectorAll('.carrusel').forEach(carrusel => {
