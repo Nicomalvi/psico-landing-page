@@ -1,15 +1,14 @@
-// envío del formulario por FormSubmit sin salir de la página
+// envío del formulario por Web3Forms sin salir de la página
 document.getElementById('contactForm').addEventListener('submit', async (e) => {
   e.preventDefault();
   const form = e.target;
   const btn = form.querySelector('.submit-btn');
-  const ajaxUrl = form.action.replace('formsubmit.co/', 'formsubmit.co/ajax/');
 
   btn.disabled = true;               // evita doble envío
   btn.textContent = 'Enviando...';
 
   try {
-    const response = await fetch(ajaxUrl, {
+    const response = await fetch(form.action, {
       method: 'POST',
       body: new FormData(form),
       headers: { 'Accept': 'application/json' }

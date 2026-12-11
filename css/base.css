@@ -35,7 +35,7 @@ h1,h2,h3,.serif{
 }
 
 .mono{
-  font-family:'IBM Plex Mono', monospace;
+  font-family:ui-monospace, Consolas, monospace; /* monospace de la compu, sin descargar fuente */
   letter-spacing:0.04em;
 }
 
@@ -73,7 +73,7 @@ section{padding:96px 32px;}
 }
 
 .section-head .eyebrow{margin-bottom:14px;}
-.section-head h2{font-size:clamp(1.7rem, 3vw, 2.3rem);}
+h2{font-size:clamp(1.7rem, 3vw, 2.3rem);} /* todos los títulos de sección iguales */
 
 @media (max-width:860px){
   section{padding:64px 20px;}

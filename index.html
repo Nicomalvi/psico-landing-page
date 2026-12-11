@@ -59,7 +59,7 @@
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=Work+Sans:wght@300;400;500;600&display=swap" rel="stylesheet">
 
 <!-- base.css va primero, después uno por sección (en el orden de la página) -->
 <link rel="stylesheet" href="css/base.css">
@@ -124,7 +124,7 @@
       <br>
       Hacia una vida con mayor bienestar.</p>
     <div class="hero-ctas">
-      <a href="#contacto" class="btn-primary">Dá el primer paso</a>
+      <a href="#contacto" class="btn-primary">Da el primer paso</a>
       <a href="#faq" class="btn-ghost">Ver preguntas frecuentes</a>
     </div>
   </div>
@@ -250,7 +250,7 @@
 <section id="faq">
   <div class="section-head">
     <span class="eyebrow">Preguntas frecuentes</span>
-    <h2>Dudas frecuentes</h2>
+    <h2>Lo que suelen preguntarme</h2>
   </div>
 
   <div class="faq">
@@ -298,7 +298,7 @@
 
 <!-- ================================================================
      CONTACTO  (#contacto)
-     Texto + formulario (FormSubmit).
+     Texto + formulario (Web3Forms).
      css/contacto.css · js/contacto.js
      ================================================================ -->
 <section class="contacto" id="contacto">
@@ -309,8 +309,12 @@
       <p>Si sentís que este puede ser un buen momento para empezar terapia, o simplemente querés hacer una consulta, escribime. Voy a leer tu mensaje y responderte a la brevedad.</p>
       <span class="mono">lic.elianamalvicino@gmail.com</span>
     </div>
-    <form id="contactForm" action="https://formsubmit.co/1342408e748eb10ac942eef4a0e98d7a" method="POST">
-      <input type="hidden" name="_captcha" value="false">
+    <form id="contactForm" action="https://api.web3forms.com/submit" method="POST">
+      <!-- Web3Forms: la access key es pública a propósito, solo sirve para mandar al mail de ella -->
+      <input type="hidden" name="access_key" value="f654b49e-5800-43e4-94d5-301c7a269cc8">
+      <input type="hidden" name="subject" value="Nueva consulta desde la web">
+      <input type="hidden" name="from_name" value="Web Lic. Eliana Malvicino">
+      <input type="checkbox" name="botcheck" style="display:none;"> <!-- trampa para bots: si la tildan, no se envía -->
       <div class="field">
         <label for="nombre">Nombre</label>
         <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required>
@@ -331,7 +335,7 @@
         <textarea id="mensaje" name="mensaje" placeholder="Escribí tu consulta..." required></textarea>
       </div>
       <button type="submit" class="submit-btn">Enviar consulta</button>
-      <span class="form-note" id="formNote">Gracias — estaremos en contacto.</span>
+      <span class="form-note" id="formNote">Gracias, te respondo a la brevedad.</span>
     </form>
   </div>
 </section>
