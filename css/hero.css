@@ -6,30 +6,13 @@
     display:grid; grid-template-columns:1fr; gap:40px; 
     align-items:center;
     justify-items:center;text-align:center;
+    
+    background-image:
+      linear-gradient(rgba(234, 240, 246, 0.6), rgba(234,240,246,1)),/*HARDCODEADO*/
+      url('../img/hero_background.jpg');
+    background-size:cover;
+    background-position: center 95%;
 }
-/* carrusel de fondo (ver css/carrusel.css): las fotos quedan detrás de todo */
-.hero .carrusel-track{position:absolute; inset:0;}
-.hero .carrusel-foto{
-  background-size:cover;
-  background-position:center 95%;
-  background-repeat:no-repeat;
-}
-/* velo celeste arriba de las fotos para que se lea el texto */
-.hero::before{
-  content:""; position:absolute; inset:0; z-index:1; pointer-events:none;
-  background:linear-gradient(rgba(234, 240, 246, 0.6), rgba(234,240,246,1));/*HARDCODEADO*/
-}
-.hero-contenido{position:relative; z-index:2;}
-
-/* flechas casi invisibles: se notan más al pasar el mouse */
-.hero .carrusel-btn{
-  z-index:2; background:none; font-size:2.2rem; color:var(--ink);
-  opacity:0.25; transition:opacity .2s;
-}
-.hero .carrusel-btn:hover{opacity:0.7;}
-.hero .carrusel-dots{z-index:2;}
-.hero .carrusel-dots span{background:rgba(27,36,49,0.15);}
-.hero .carrusel-dots span.activo{background:rgba(27,36,49,0.45);}
 .hero h1{
   font-size:clamp(2.4rem, 5vw, 3.6rem);
   /*max-width:11ch; todo en un renglon*/
@@ -63,5 +46,5 @@
 @media (max-width:860px){
   .hero{grid-template-columns:1fr; padding-top:60px;}
   .hero{padding:60px 20px 80px;}
-  .hero .carrusel-foto{background-position: 95% 95%; }
+  .hero{background-position: 95% 95%; }
 }

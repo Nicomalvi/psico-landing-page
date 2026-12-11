@@ -63,7 +63,7 @@
 
 <!-- base.css va primero, después uno por sección (en el orden de la página) -->
 <link rel="stylesheet" href="css/base.css">
-<link rel="stylesheet" href="css/carrusel.css"> <!-- genérico, lo usan el hero y sobre mí -->
+<link rel="stylesheet" href="css/carrusel.css"> <!-- genérico, hoy lo usa sobre mí -->
 <link rel="stylesheet" href="css/header.css">
 <link rel="stylesheet" href="css/hero.css">
 <link rel="stylesheet" href="css/sobre.css">
@@ -111,23 +111,11 @@
 
 <!-- ================================================================
      HERO
-     Título principal y botones, con un carrusel de fotos de fondo que pasa solo.
-     Foto nueva -> copiar un .carrusel-foto entero (zoom propio de una foto -> en su style)
-
-     cada foto tiene su style porque son cambios pequeños, armar una clase carrusel-foto, editar sobre.css... overkill
-
-     css/hero.css · css/carrusel.css · js/carrusel.js
+     Título principal y botones, la imagen de fondo se define en el CSS.
+     css/hero.css
      ================================================================ -->
-<section class="hero carrusel" data-auto="6000">
-  <div class="carrusel-track">
-    <div class="carrusel-foto" style="background-image:url('img/hero_background.jpg');"></div>
-    <div class="carrusel-foto" style="background-image:url('img/aula.jpg'); background-position:center 65%;"></div>
-  </div>
-  <button class="carrusel-btn prev" aria-label="Foto anterior">‹</button>
-  <button class="carrusel-btn next" aria-label="Foto siguiente">›</button>
-  <div class="carrusel-dots"></div>
-
-  <div class="hero-contenido">
+<section class="hero">
+  <div>
     <span class="eyebrow">Psicología clínica · Online · Presencial</span>
     <h1>Terapia como <em>pausa</em>, <em>encuentro</em> y <em>camino</em>.</h1>
     <p class="lead">Pausa para salir del piloto automático. 
@@ -146,6 +134,9 @@
      SOBRE MÍ  (#sobre)
      Carrusel de fotos (sin pase automático) + texto y credenciales.
      Foto nueva -> copiar un .carrusel-foto entero (zoom propio de una foto -> en su style)
+
+     cada foto tiene su style porque son cambios pequeños, armar una clase carrusel-foto, editar sobre.css... overkill
+
      css/sobre.css · css/carrusel.css · js/carrusel.js
      ================================================================ -->
 <section class="sobre" id="sobre">
@@ -156,6 +147,8 @@
              style="background-image:url('img/sobre-mi/AASM.jpg'); background-size:145% auto; background-position:center 71%;"></div>
         <div class="carrusel-foto" role="img" aria-label="Jornada de atención psicológica gratuita de Psico en Acción"
              style="background-image:url('img/sobre-mi/psico_en_accion.jpg');"></div>
+        <div class="carrusel-foto" role="img" aria-label="Eliana en una actividad grupal en un aula"
+             style="background-image:url('img/sobre-mi/aula.jpg'); background-size:auto 120%; background-position:center 50%;"></div>
       </div>
       <button class="carrusel-btn prev" aria-label="Foto anterior">‹</button>
       <button class="carrusel-btn next" aria-label="Foto siguiente">›</button>
